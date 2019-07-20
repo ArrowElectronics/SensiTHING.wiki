@@ -1,7 +1,7 @@
 # **SensiTHING: Environmental Monitoring Module with Wireless Charging Capability**
 
 # Introduction
-SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for smoke detection and environmental sensing applications. SensiTHING features Bluetooth® Low Energy (BLE) 5.0 connectivity and an array of sensors including a smoke detector, accelerometer, temperature, and more.
+SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for environmental sensing applications. SensiTHING features Bluetooth® Low Energy (BLE) 5.0 connectivity and an array of sensors including a smoke detector, accelerometer, temperature, and more.
 
 ### Product photo
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Image.png)  
