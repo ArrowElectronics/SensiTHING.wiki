@@ -10,7 +10,7 @@ SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for s
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiThing-BlockDiagram.png)  
 
 ### Further Details
-See [product brief]() for a summary of product features and benefits.
+See [product brief](../blob/master/board_design/SensiThing_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
 [Analog Devices ADPD188BI](https://www.arrow.com/en/products/search?cat=&q=ADPD188BI&r=true): Optical module for smoke detection which includes two LEDs, photodiode, and Analog Front-End (AFE) integrated together in a single package  
