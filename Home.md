@@ -1,1 +1,24 @@
-Under construction 2 - Anion.
+# **SensiTHING: Smoke Detection and Environmental Monitoring Module with Wireless Charging Capability**
+
+# Introduction
+SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for smoke detection and environmental sensing applications. SensiTHING features Bluetooth® Low Energy (BLE) 5.0 connectivity and an array of sensors including a smoke detector, accelerometer, temperature, and more.
+
+### Product photo
+![](https://github.com/sgm6733/SensiTHING/blob/master/images/SensiTHING_Images1_Jun22.png)  
+
+### Block Diagram  
+![](https://github.com/sgm6733/SensiTHING/blob/master/images/SensiThing-BlockDiagram.png)  
+
+### Further Details
+See [product brief]() for a summary of product features and benefits.
+
+### Featured Products
+[Analog Devices ADPD188BI](https://www.arrow.com/en/products/search?cat=&q=ADPD188BI&r=true): Optical module for smoke detection which includes two LEDs, photodiode, and Analog Front-End (AFE) integrated together in a single package  
+[Analog Devices ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Low-power 3-axis accelerometer  
+[Analog Devices ADT7420](https://www.arrow.com/en/products/search?cat=&q=ADT7420&r=true): ±0.25°C accurate temperature sensor  
+[Silicon Labs Si7006-A20](https://www.arrow.com/en/products/search?cat=&q=Si7006-A20&r=true): Humidity sensor  
+
+# SensiTHING Development Kit  
+Find information about the SensiTHING Development Kit [here]()
+
+
