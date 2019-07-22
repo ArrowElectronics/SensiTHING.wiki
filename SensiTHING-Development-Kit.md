@@ -1,6 +1,6 @@
 # Introduction  
 
-SensiTHING Developmrnt Kit (part number [SIBAS-WC-DKL](https://www.arrow.com/en/products/sibas-wc-dkl/sensiedge)) includes three units.
+SensiTHING Development Kit (part number [SIBAS-WC-DKL](https://www.arrow.com/en/products/sibas-wc-dkl/sensiedge)) includes three units.
 
 1. SensiTHING module 
 2. Connector Board for a programmer
