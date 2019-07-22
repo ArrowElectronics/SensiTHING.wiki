@@ -1,5 +1,5 @@
 # My Menu
-* [SensiTHING]()
+* [SensiTHING][home]
 * [SensiTHING Development Kit][dev]
    * [Quick Start][quick]
    * [SensiEDGE Demo][sensiedge]
@@ -8,6 +8,7 @@
    * [Charging][charging]
    * [Updating Firmware][updating]
 
+[home]: https://github.com/ArrowElectronics/SensiTHING/wiki
 [dev]: SensiTHING-Development-Kit
 [sensiedge]: SensiEDGE-Demo
 [quick]: Quick-Start
