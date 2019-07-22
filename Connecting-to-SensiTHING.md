@@ -3,7 +3,7 @@ After connecting to the device, green led blinks (see figure below) and the **Se
 
 <p align="center">
     <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Active_Mode.png" width="300"/>  
-    <b>Figure: SensiTHING in Active Mode</b>
+    <br><b>Figure: SensiTHING in Active Mode</b>
 </p>
  
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Environment_sensor_information_in_SensiEDGE_Demo.png)  
