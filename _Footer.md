@@ -1,6 +1,6 @@
 ### Where to buy  
 
-Please see Arrow website to purchase
+Please see **Arrow** website to purchase
 
 | Board Name | Part # |
 | :--------- | :----- |
