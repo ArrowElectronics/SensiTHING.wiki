@@ -17,6 +17,6 @@ SensiTHING Developmrnt Kit (part number [SIBAS-WC-DKL](https://www.arrow.com/en/
 * [Charging]()
 * [Updating Firmware]()
 * [Firmware Demo]()
-* [Structure]()
+* [Project Structure]()
 * [Software Dependencies]()
 
