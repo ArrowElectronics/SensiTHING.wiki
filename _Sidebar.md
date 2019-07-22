@@ -4,10 +4,13 @@
    * [Quick Start][quick]
    * [Connecting to SensiTHING][conn]
    * [SensiTHING Standard Modes][modes]
-   * [Charging][charg]
+   * [Charging][charging]
    * [Updating Firmware][updating]
 
 [dev]: SensiTHING-Development-Kit
 [quick]: Quick-Start
-
+[conn]: Connecting-to-SensiTHING
+[modes]: SensiTHING-Standard-Modes
+[charging]: Charging
+[updating]: Updating-Firmware
 
