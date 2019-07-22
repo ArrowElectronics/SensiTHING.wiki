@@ -8,4 +8,4 @@ After connecting to the device, green led blinks (see figure below) and the **Se
 
 
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Environment_sensor_information_in_SensiEDGE_Demo.png)  
-**Figure: SensiTHING in SensiEDGE Demo**
+**Figure: Environment sensor information in SensiEDGE Demo**
