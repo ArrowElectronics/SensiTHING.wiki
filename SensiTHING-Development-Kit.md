@@ -1,6 +1,6 @@
 # Introduction  
 
-SensiTHING Development Kit (part number [SIBAS-WC-DKL](https://www.arrow.com/en/products/sibas-wc-dkl/sensiedge)) includes three units.
+The SensiTHING Development Kit (part number [SIBAS-WC-DKL](https://www.arrow.com/en/products/sibas-wc-dkl/sensiedge)) integrates a microcontroller (MCU), a variety of sensors, Bluetooth connectivity, and wireless charging technology. The kit allows a user to rapidly develop sensing applications without a need for RF experience or expertise. The kit includes example software and a means for programming and debugging. The kit includes the following three hardware units.
 
 1. SensiTHING module 
 2. Connector Board for a programmer
