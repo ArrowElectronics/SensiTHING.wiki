@@ -5,6 +5,7 @@ Since the SensiTHING 1.0 module does not have a hard power button, it is always 
 <p align="center">
     <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Advertisement_Mode.png" width="300"/>
 </p>
+**Figure: SensiTHING 1.0 in advertisement mode**
 
 # Windows application "SensiEDGE Demo"   
 
