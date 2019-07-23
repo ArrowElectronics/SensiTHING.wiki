@@ -7,6 +7,7 @@
    * [SensiTHING Standard Modes][modes]
    * [Charging][charging]
    * [Updating Firmware][updating]
+* [Firmware Demo][fdemo]
 
 [home]: https://github.com/ArrowElectronics/SensiTHING/wiki
 [dev]: SensiTHING-Development-Kit
@@ -16,4 +17,4 @@
 [modes]: SensiTHING-Standard-Modes
 [charging]: Charging
 [updating]: Updating-Firmware
-
+[fdemo]: Firmware Demo
