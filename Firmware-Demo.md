@@ -44,7 +44,7 @@ mailto: Support@SensiEDGE.com.
 The project was built using the development environment Simplicity Studio v4.  
 
 Compiler: 
-- GNU ARM v7.2.1
+- GNU ARM v7.2.1  
 Gecko SDK Suite:  
 - Bluetooth 2.10.1.0, MCU 5.6.1.0, Micrium OS Kernel (v2.4.1)
 
