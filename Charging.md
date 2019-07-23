@@ -7,6 +7,6 @@ While charging, the status is displayed on the blue LEDs:
 -	Lit constantly - charging is complete.  
   
   
-<img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_using_wireless_charger.png" width="300"/>  
+<img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_using_wireless_charger.png" width="500"/>  
 
 **Figure: Charging SensiTHING 1.0 using wireless charger**
