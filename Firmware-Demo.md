@@ -55,9 +55,9 @@ To do this, click on the tab "Project -> Properties", open the tab "C/C++ Build 
 
 To solve possible issues when migrating to newer versions of an SDK, please refer to the Silabs website.  
 
-Latest documentation: https://docs.silabs.com/bluetooth/latest/  
+* Latest documentation: https://docs.silabs.com/bluetooth/latest/  
 
-Support: https://www.silabs.com/community/wireless/bluetooth/knowledge-base.entry  
+* Support: https://www.silabs.com/community/wireless/bluetooth/knowledge-base.entry  
 
 
 
