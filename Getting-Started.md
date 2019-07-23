@@ -4,8 +4,9 @@ Since the SensiTHING 1.0 module does not have a hard power button, it is always 
   
 
 <p align="center">
-<img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Advertisement_Mode.png" width="300"/><br/>
-<b>Figure: SensiTHING 1.0 in advertisement mode</b>
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Advertisement_Mode.png" width="300"/>
+   <br/>
+   <b>Figure: SensiTHING 1.0 in advertisement mode</b>
 </p>  
 
 
@@ -20,8 +21,9 @@ mailto: Support@SensiEDGE.com.
 By a default, the device has a Bluetooth name "SensiTHING1.0".  
   
 <p align="center">
-<img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png"/><br/>
-<b>Figure: SensiTHING 1.0 in SensiEDGE Demo</b>
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png"/>
+   <br/>
+   <b>Figure: SensiTHING 1.0 in SensiEDGE Demo</b>
 </p>  
 
  
@@ -30,9 +32,14 @@ After a device connects to SensiTHING, the green led blinks and the “SensiEDGE
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Active_Mode.png" width="300"/>  
-   <br/><b>Figure: SensiTHING in Active Mode</b><br/>
+   <br/>
+   <b>Figure: SensiTHING in Active Mode</b>
 </p> 
 
 
-![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Environment_sensor_information_in_SensiEDGE_Demo.png)  
-**Figure: Environment sensor information in SensiEDGE Demo**
+<p align="center"> 
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Environment_sensor_information_in_SensiEDGE_Demo.png"/>
+   <br/>
+   <b>Figure: Environment sensor information in SensiEDGE Demo</b>
+</p>  
+
