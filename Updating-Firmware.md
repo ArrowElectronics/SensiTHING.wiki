@@ -9,8 +9,9 @@ The process of updating the standard for BLE devices from SiLabs can be found at
     a. Android users can use any transfer method e.g. Dropbox. Android users need to navigate to SiliconLabs_BGApp/OTAFiles directory in their phone's file system and create a new subfolder for storing the .gbl files. This is where the Blue Gecko App can find them. 
   
     b. iOS users can upload the files to iCloud. The app will prompt to download the files from iCloud.
-3. Launch the Blue Gecko mobile app.  
-        In the Blue Gecko App.
+3. Launch the Blue Gecko mobile app. 
+  
+        **In the Blue Gecko App.**
 4. Go to Bluetooth Browser and find and connect to your device (default name "SensiTHING1.0").
 5. Open the pop-up menu in the upper right corner and select OTA.
 6. Select Partial OTA and look for your newly created folder in the Folder dropdown menu. iOS users can select from iCloud at this stage.
