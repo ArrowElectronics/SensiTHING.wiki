@@ -47,7 +47,19 @@ Compiler:
 - GNU ARM v7.2.1  
 
 Gecko SDK Suite:  
-- Bluetooth 2.10.1.0, MCU 5.6.1.0, Micrium OS Kernel (v2.4.1)
+- Bluetooth 2.10.1.0, MCU 5.6.1.0, Micrium OS Kernel (v2.4.1)  
+
+The user can change the used components to newer ones.  
+
+To do this, click on the tab "Project -> Properties", open the tab "C/C++ Build -> Board/Part/SDK"  
+
+To solve possible issues when migrating to newer versions of an SDK, please refer to the Silabs website.  
+
+Latest documentation: https://docs.silabs.com/bluetooth/latest/  
+
+Support: https://www.silabs.com/community/wireless/bluetooth/knowledge-base.entry  
+
+
 
  
 
