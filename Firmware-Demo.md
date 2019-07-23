@@ -38,6 +38,16 @@ The entry point of the application is in file \Projects\SensiTHING1.0\main.c.
  
 Contact SensiEDGE support services for further information:  
 mailto: Support@SensiEDGE.com.  
+
+# Software Dependencies  
+
+The project was built using the development environment Simplicity Studio v4.  
+
+Compiler: 
+- GNU ARM v7.2.1
+Gecko SDK Suite:  
+- Bluetooth 2.10.1.0, MCU 5.6.1.0, Micrium OS Kernel (v2.4.1)
+
  
 
 
