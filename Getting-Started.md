@@ -30,5 +30,5 @@ After a device connects to SensiTHING, the green led blinks and the “SensiEDGE
 </p> 
 
 
-![(https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Environment_sensor_information_in_SensiEDGE_Demo.png)  
+![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Environment_sensor_information_in_SensiEDGE_Demo.png)  
 **Figure: Environment sensor information in SensiEDGE Demo**
