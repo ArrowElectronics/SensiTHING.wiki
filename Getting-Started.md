@@ -28,7 +28,7 @@ By a default, the device has a Bluetooth name "SensiTHING1.0".
 </p>  
 
  
-After a device connects to SensiTHING, the green led blinks and the “SensiEDGE Demo” shows Environment sensors information. 
+After a device connects to SensiTHING, the green led blinks and the **“SensiEDGE Demo”** shows Environment sensors information. 
 
 
 <p align="center">
