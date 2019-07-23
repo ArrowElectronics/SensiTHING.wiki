@@ -8,7 +8,7 @@ The firmware can be downloaded to the SensiTHING 1.0 using the “Blue Gecko App
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_to_J-Link_Programmer.png"/>
-   <br/>
+   <br/><br/>
    <b>Figure: The SensiTHING 1.0  connected to the J-Link programmer</b>
 </p>  
 
