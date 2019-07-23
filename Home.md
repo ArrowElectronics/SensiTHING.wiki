@@ -19,6 +19,6 @@ See [product brief](../blob/master/board_design/SensiThing_PB.pdf) for a summary
 [Silicon Labs Si7006-A20](https://www.arrow.com/en/products/search?cat=&q=Si7006-A20&r=true): Humidity sensor  
 
 # SensiTHING Development Kit  
-Find information about the SensiTHING Development Kit [here]()
+Find information about the SensiTHING Development Kit [here](SensiTHING-Development-Kit)
 
 
