@@ -2,11 +2,6 @@
 * [SensiTHING][home]
 * [SensiTHING Development Kit][dev]
 * [Getting Started][start]
-   * [SensiEDGE Demo][sensiedge]
-   * [Connecting to SensiTHING][conn]
-   * [SensiTHING Standard Modes][modes]
-   * [Charging][charging]
-   * [Updating Firmware][updating]
 * [Firmware Demo][fdemo]
 
 
