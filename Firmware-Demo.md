@@ -1,3 +1,5 @@
+# Introduction
+
 The source of the standard firmware can be downloaded from the GitHub repository:
 https://github.com/SensiEDGE/SensiTHING1.0/tree/master/Firmware
   
@@ -9,4 +11,15 @@ The firmware can be downloaded to the SensiTHING 1.0 using the “Blue Gecko App
    <br/>
    <b>Figure: The SensiTHING 1.0  connected to the J-Link programmer</b>
 </p>  
+
+# The Project Structure  
+
+The SensiEdge Team used Simplicity Studio v4 for building the project, but a user is free to port the project to some other IDE. The project SensiTHING 1.0 is based on the demo project "SOC-Empty" from SiLabs.  
+
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING-package-folder-structure.png"/>
+   <br/>
+   <b>Figure: SensiTHING 1.0 package folder structure</b>
+</p>
+ 
   
