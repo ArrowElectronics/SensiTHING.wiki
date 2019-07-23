@@ -1,1 +1,1 @@
-![]()
+![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Detailed_Blockdiagram.JPG)
