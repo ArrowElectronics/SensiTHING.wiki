@@ -100,7 +100,7 @@ The process of updating the standard for BLE devices from SiLabs can be found at
 8. Finally, press OTA and your upgrade should start.  
   
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Updating-firmware.png"/>
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Firmware-Updating.png"/>
    <br/>
    <b>Figure: Updating SensiTHING 1.0 firmware</b>
 </p>  
