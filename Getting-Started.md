@@ -45,7 +45,7 @@ After a device connects to SensiTHING, the green led blinks and the “SensiEDGE
 
 # SensiTHING Standard Modes  
 
-By default the SensiTHING 1.0 has 5 available working modes:  
+By default, the SensiTHING 1.0 has 5 available working modes:  
   
    1. Environmental  
    2. Accelerometer  
@@ -53,5 +53,8 @@ By default the SensiTHING 1.0 has 5 available working modes:
    4. Battery status  
    5. Smoke sensor  
   
-![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Available_modes_SensiTHING.png)  
-**Figure: Available modes of SensiTHING 1.0**
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Available_modes_SensiTHING.png"/>
+   <br/>
+   <b>Figure: Available modes of SensiTHING 1.0</b>
+</p>
