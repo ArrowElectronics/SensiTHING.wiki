@@ -3,4 +3,5 @@ Contact SensiEDGE support services for further information:
 mailto: Support@SensiEDGE.com.
 
 
-![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png)
+![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png)  
+**Figure: SensiTHING 1.0 in SensiEDGE Demo**
