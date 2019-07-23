@@ -20,6 +20,11 @@ The SensiEdge Team used Simplicity Studio v4 for building the project, but a use
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING-package-folder-structure.png"/>
    <br/><br/>
    <b>Figure: SensiTHING 1.0 package folder structure</b>
-</p>
+</p>  
+
+- \Projects\bootloader-storage-internal-single-512k: bootloader project for demo application. This is the original bootloader from SiLabs for chips with flash size 512k.
+- \Projects\SensiTHING1.0:  contains project and user files.
+- \Wiki: contains datasheets, schematic and other additional information.
+
  
   
