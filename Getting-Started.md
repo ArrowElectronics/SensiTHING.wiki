@@ -8,6 +8,7 @@ Since the SensiTHING 1.0 module does not have a hard power button, it is always 
 <b>Figure: SensiTHING 1.0 in advertisement mode</b><br/>
 </p> 
   
+  
 
 # Windows application "SensiEDGE Demo"   
 
