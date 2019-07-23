@@ -99,4 +99,9 @@ The process of updating the standard for BLE devices from SiLabs can be found at
 7. Once you have selected the folder, you can select your .gbl image from the App dropdown. Use the application.gbl image.
 8. Finally, press OTA and your upgrade should start.  
   
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Updating-firmware.png"/>
+   <br/>
+   <b>Figure: Updating SensiTHING 1.0 firmware</b>
+</p>  
 
