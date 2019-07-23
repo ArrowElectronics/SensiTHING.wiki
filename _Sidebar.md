@@ -13,7 +13,7 @@
 [home]: https://github.com/ArrowElectronics/SensiTHING/wiki
 [dev]: SensiTHING-Development-Kit
 [sensiedge]: SensiEDGE-Demo
-[start]: Getting-Started
+[start]: Quick-start
 [conn]: Connecting-to-SensiTHING
 [modes]: SensiTHING-Standard-Modes
 [charging]: Charging
