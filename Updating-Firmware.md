@@ -5,8 +5,8 @@ The original firmware for updating can be found on GitHub:  SensiTHING1.0.gbl (h
 The process of updating the standard for BLE devices from SiLabs can be found at the following link but a summary of the instructions are included below (https://www.silabs.com/community/wireless/bluetooth/knowledge-base.entry.html/2018/05/30/using_blue_geckoapp-88g7).  
   
 1. Download Blue Gecko mobile app (Android / iOS).
-2. Transfer the application.gbl file to your smartphone for the mobile app to find.
-    a. Android users can use any transfer method e.g. Dropbox. Android users need to navigate to SiliconLabs_BGApp/OTAFiles directory in their phone's file system and create a new subfolder for storing the .gbl files. This is where the Blue Gecko App can find them.
+2. Transfer the application.gbl file to your smartphone for the mobile app to find.  
+    a. Android users can use any transfer method e.g. Dropbox. Android users need to navigate to SiliconLabs_BGApp/OTAFiles directory in their phone's file system and create a new subfolder for storing the .gbl files. This is where the Blue Gecko App can find them.  
     b. iOS users can upload the files to iCloud. The app will prompt to download the files from iCloud.
 3. Launch the Blue Gecko mobile app.  
 
