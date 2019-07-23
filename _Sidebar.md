@@ -1,16 +1,13 @@
 # My Menu
 * [SensiTHING][home]
 * [SensiTHING Development Kit][dev]
+* [SensiTHING Detailed Block Diagram][detailBD]
 * [Getting Started][start]
 * [Firmware Demo][fdemo]
 
 
 [home]: https://github.com/ArrowElectronics/SensiTHING/wiki
 [dev]: SensiTHING-Development-Kit
-[sensiedge]: SensiEDGE-Demo
+[detailBD]: 
 [start]: Getting-Started
-[conn]: Connecting-to-SensiTHING
-[modes]: SensiTHING-Standard-Modes
-[charging]: Charging
-[updating]: Updating-Firmware
 [fdemo]: Firmware-Demo
