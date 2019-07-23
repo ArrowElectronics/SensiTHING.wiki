@@ -8,6 +8,6 @@
 
 [home]: https://github.com/ArrowElectronics/SensiTHING/wiki
 [dev]: SensiTHING-Development-Kit
-[detailBD]: 
+[detailBD]: SensiTHING-1.0-Module-Detailed-Block-Diagram 
 [start]: Getting-Started
 [fdemo]: Firmware-Demo
