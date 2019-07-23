@@ -17,4 +17,4 @@
 [modes]: SensiTHING-Standard-Modes
 [charging]: Charging
 [updating]: Updating-Firmware
-[fdemo]: Firmware Demo
+[fdemo]: Firmware-Demo
