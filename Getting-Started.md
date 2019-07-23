@@ -3,3 +3,9 @@ Since the SensiTHING 1.0 module does not have a hard power button, it is always 
 <p align="center">
     <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Advertisement_Mode.png" width="300"/>
 </p>
+
+# Windows application "SensiEDGE Demo"   
+
+For working with SensiTHING 1.0, the [SensiEDGE Demo](https://drive.google.com/file/d/1B-s9OgOoMGWN1LJbVlrgVQ8l0InYyNJF/view?usp=sharing) application can be used.  
+Contact SensiEDGE support services for further information:  
+mailto: Support@SensiEDGE.com.
