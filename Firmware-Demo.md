@@ -18,7 +18,7 @@ The SensiEdge Team used Simplicity Studio v4 for building the project, but a use
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING-package-folder-structure.png"/>
-   <br/>
+   <br/><br/>
    <b>Figure: SensiTHING 1.0 package folder structure</b>
 </p>
  
