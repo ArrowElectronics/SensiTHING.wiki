@@ -9,5 +9,7 @@ The process of updating the standard for BLE devices from SiLabs can be found at
   
     b. iOS users can upload the files to iCloud. The app will prompt to download the files from iCloud.
 3. Launch the Blue Gecko mobile app.  
+  
+
 
  
