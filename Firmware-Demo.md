@@ -24,7 +24,9 @@ The SensiEdge Team used Simplicity Studio v4 for building the project, but a use
 
 - **\Projects\bootloader-storage-internal-single-512k:** bootloader project for demo application. This is the original bootloader from SiLabs for chips with flash size 512k.
 - **\Projects\SensiTHING1.0:** contains project and user files.
-- **\Wiki:** contains datasheets, schematic and other additional information.
+- **\Wiki:** contains datasheets, schematic and other additional information.  
+
+The project directory (**\Projects\SensiTHING1.0SensiTHING1.0**) contains the file and folder structure created by the Simplicity Studio launcher. This directory also contains the folder "Libs," - itwhich contains the user project files.
 
  
   
