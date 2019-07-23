@@ -1,7 +1,7 @@
 # My Menu
 * [SensiTHING][home]
 * [SensiTHING Development Kit][dev]
-   * [Quick Start][quick]
+* [Getting Started][start]
    * [SensiEDGE Demo][sensiedge]
    * [Connecting to SensiTHING][conn]
    * [SensiTHING Standard Modes][modes]
@@ -13,7 +13,7 @@
 [home]: https://github.com/ArrowElectronics/SensiTHING/wiki
 [dev]: SensiTHING-Development-Kit
 [sensiedge]: SensiEDGE-Demo
-[quick]: Quick-Start
+[start]: Getting-Started
 [conn]: Connecting-to-SensiTHING
 [modes]: SensiTHING-Standard-Modes
 [charging]: Charging
