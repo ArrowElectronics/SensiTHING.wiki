@@ -10,6 +10,15 @@ The process of updating the standard for BLE devices from SiLabs can be found at
   
     b. iOS users can upload the files to iCloud. The app will prompt to download the files from iCloud.
 3. Launch the Blue Gecko mobile app.  
+        In the Blue Gecko App.
+4. Go to Bluetooth Browser and find and connect to your device (default name "SensiTHING1.0").
+5. Open the pop-up menu in the upper right corner and select OTA.
+6. Select Partial OTA and look for your newly created folder in the Folder dropdown menu. iOS users can select from iCloud at this stage.
+7. Once you have selected the folder, you can select your .gbl image from the App dropdown. Use the application.gbl image.
+8. Finally, press OTA and your upgrade should start.  
+  
+
+  
   
 
 
