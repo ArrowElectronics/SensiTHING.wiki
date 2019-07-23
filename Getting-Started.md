@@ -8,8 +8,6 @@ Since the SensiTHING 1.0 module does not have a hard power button, it is always 
 <b>Figure: SensiTHING 1.0 in advertisement mode</b>
 </p> 
   
-**Figure: SensiTHING 1.0 in advertisement mode**
-  
 
 # Windows application "SensiEDGE Demo"   
 
@@ -22,7 +20,11 @@ mailto: Support@SensiEDGE.com.
 By a default, the device has a Bluetooth name "SensiTHING1.0".  
   
 
-![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png)  
+<p align="center">
+<img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png"/><br/>
+<b>Figure: SensiTHING 1,0 in SensiEDGE Demo</b>
+</p>  
+
 **Figure: SensiTHING 1.0 in SensiEDGE Demo**  
   
  
