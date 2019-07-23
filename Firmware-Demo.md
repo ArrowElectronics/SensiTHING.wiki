@@ -34,7 +34,8 @@ The project directory (**\Projects\SensiTHING1.0SensiTHING1.0**) contains the fi
    <b>Figure: SensiTHING 1.0 project folder structure</b>
 </p>  
 
-The entry point of the application is in file \Projects\SensiTHING1.0\main.c.  
+The entry point of the application is in file \Projects\SensiTHING1.0\main.c. 
+ 
 Contact SensiEDGE support services for further information:  
 mailto: Support@SensiEDGE.com.  
  
