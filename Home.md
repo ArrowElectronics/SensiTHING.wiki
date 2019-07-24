@@ -7,7 +7,7 @@ SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for e
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Module.png)  
 
 ### Block Diagram  
-![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiThing-BlockDiagram.png)  
+![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiThing-BlockDiagram.jpg)  
 
 ### Further Details
 See [product brief](../blob/master/board_design/SensiThing_PB.pdf) for a summary of product features and benefits.
