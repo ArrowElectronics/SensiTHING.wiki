@@ -18,7 +18,7 @@ Contact SensiEDGE support services for further information:
 Support@SensiEDGE.com.  
   
 # Connecting to SensiTHING 1.0
-1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it following the [charging](charging) instructions.
+1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it following the [charging instructions](charging).
  
 2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX. 
 Six blue LEDs should light up on the periphery of the charger platform.
