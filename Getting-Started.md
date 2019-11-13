@@ -39,7 +39,11 @@ Six blue LEDs should light up on the periphery of the charger platform.
 5. Launch, by double-click on the icon, the “SensiEDGE Demo” application. By a default, the device has a Bluetooth name “SensiTHING1.0”. Status LED will change from RED to Green light that Indicate Connected to the APP.
 Figure 4 - SensiTHING 1.0 in “SensiEDGE Demo”
  
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png"/>
+   <br/>
+   <b>Figure: SensiTHING 1.0 in SensiEDGE Demo</b>
+</p>
 
 After a device connects to the SensiTHING sensor unit, the green LED blinks and the “SensiEDGE Demo” Windows App shows sensor information in the “Environment” mode.
 
@@ -48,13 +52,6 @@ After a device connects to the SensiTHING sensor unit, the green LED blinks and 
 By a default, the device has a Bluetooth name "SensiTHING1.0".  
   
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png"/>
-   <br/>
-   <b>Figure: SensiTHING 1.0 in SensiEDGE Demo</b>
-</p>  
-
  
 After a device connects to SensiTHING, the green led blinks and the "**SensiEDGE Demo**" shows Environment sensors information. 
 
