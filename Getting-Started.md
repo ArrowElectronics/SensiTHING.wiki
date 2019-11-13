@@ -12,12 +12,26 @@ Since the SensiTHING 1.0 module does not have a hard power button, it is always 
 
 # Windows application "SensiEDGE Demo"   
 
-For working with SensiTHING 1.0, the [SensiEDGE Demo](https://drive.google.com/file/d/1B-s9OgOoMGWN1LJbVlrgVQ8l0InYyNJF/view?usp=sharing) application can be used. 
+Download and install the [SensiEDGE Demo](https://drive.google.com/file/d/1B-s9OgOoMGWN1LJbVlrgVQ8l0InYyNJF/view?usp=sharing) application. 
  
 Contact SensiEDGE support services for further information:  
 Support@SensiEDGE.com.  
   
-# Connecting to SensiTHING 1.0  
+# Connecting to SensiTHING 1.0
+1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it using the wireless charger board (SIRWPT-A48).
+Approximate charging times from a fully discharged state to the following levels are listed below.
+
+| % Charged | Charging Time |
+| :-------- | :------------ |
+| 20% | 40 Minutes |
+| 50% | 1 Hour 40 minutes |
+| 70% | 2 Hours 20 minutes |
+| 100% | - |
+ 
+2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX. 
+Six blue LEDs should light up on the periphery of the charger platform.
+
+  
 
 By a default, the device has a Bluetooth name "SensiTHING1.0".  
   
