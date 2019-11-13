@@ -4,6 +4,7 @@
 * [SensiTHING Development Kit][dev]  
   * [Getting Started][start]
   * [Updating Firmware][fdemo]
+  * [Charging][charging]
 
 
 [home]: https://github.com/ArrowElectronics/SensiTHING/wiki
@@ -11,3 +12,4 @@
 [detailBD]: SensiTHING-1.0-Module-Detailed-Block-Diagram 
 [start]: Getting-Started
 [fdemo]: Updating-firmware
+[charging]: charging
