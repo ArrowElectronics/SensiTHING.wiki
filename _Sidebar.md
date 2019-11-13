@@ -1,6 +1,6 @@
 # My Menu
 * [SensiTHING][home]
-* [SensiTHING Detailed Block Diagram][detailBD]
+* [Detailed Block Diagram][detailBD]
 * [SensiTHING Development Kit][dev]  
   * [Getting Started][start]
   * [Updating Firmware][fdemo]
