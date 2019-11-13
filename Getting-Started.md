@@ -18,15 +18,7 @@ Contact SensiEDGE support services for further information:
 Support@SensiEDGE.com.  
   
 # Connecting to SensiTHING 1.0
-1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it using the wireless charger board (SIRWPT-A48).
-Approximate charging times from a fully discharged state to the following levels are listed below.
-
-| % Charged | Charging Time |
-| :-------- | :------------ |
-| 20% | 40 Minutes |
-| 50% | 1 Hour 40 minutes |
-| 70% | 2 Hours 20 minutes |
-| 100% | - |
+1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it following the [charging](charging) instructions.
  
 2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX. 
 Six blue LEDs should light up on the periphery of the charger platform.
@@ -84,24 +76,6 @@ By default, the SensiTHING 1.0 has five available working modes. Note that addit
    <br/>
    <b>Figure: Available modes of SensiTHING 1.0</b>
 </p>  
-
-# Charging  
-
-The SensiTHING 1.0 device is powered by a Li-Ion battery with a capacity of 100 mAh. The battery is charged using the wireless charger. Connect the wireless charger to a 5V power source (USB port PC) using a micro USB cable. Place the SensiTHING 1.0 module on top of the wireless charger.  
-
-While charging, the status is displayed on the blue LEDs:  
-
-- Slow blinking (0.8s) - charging in progress.  
-- Fast blinking (0.3s) - charging error.  
-- Lit constantly - charging is complete.  
-  
-  
-<p align="center">
-   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_using_wireless_charger.png" width="500"/>  
-   <br/>
-   <b>Figure: Charging SensiTHING 1.0 using wireless charger</b>
-</p>  
-
 
 # Firmware Updating  
 
