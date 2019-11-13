@@ -80,4 +80,4 @@ While charging, the status is displayed on the blue LEDs:
 
 # Firmware Updating  
 
-The SensiTHING Development Kit ships with firmware, but can be updated, if desired, by following the [updating firmware](Updating-firmware) instructions.
+The SensiTHING Development Kit ships pre-loaded with firmware, but can be updated, if desired, by following the [updating firmware](Updating-firmware) instructions.
