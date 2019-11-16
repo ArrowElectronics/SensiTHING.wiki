@@ -35,7 +35,6 @@ Six blue LEDs should light up on the periphery of the charger platform.
 4. To activate the sensor unit, press and hold the button for 5 seconds until the Status LED lights up red.
 
 5. Launch, by double-clicking on the icon, the “SensiEDGE Demo” application. By a default, the device has a Bluetooth name “SensiTHING1.0”. Status LED will change from RED to Green light that Indicate Connected to the APP.
-Figure 4 - SensiTHING 1.0 in “SensiEDGE Demo”
  
 <p align="center">
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png"/>
