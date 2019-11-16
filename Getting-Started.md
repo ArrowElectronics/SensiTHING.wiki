@@ -15,7 +15,7 @@ Since the SensiTHING 1.0 module does not have a hard power button, it is always 
 Download and install the [SensiEDGE Demo](https://drive.google.com/file/d/1B-s9OgOoMGWN1LJbVlrgVQ8l0InYyNJF/view?usp=sharing) application. 
  
 Contact SensiEDGE support services for further information:  
-Support@SensiEDGE.com.  
+kfeja@arroweurope.com.  
   
 # Connecting to SensiTHING 1.0
 1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it following the [charging instructions](charging).
