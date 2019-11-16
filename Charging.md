@@ -1,4 +1,4 @@
-The sensor unit ([SIBAS-WPR32](https://www.arrow.com/en/products/sibas-wpr32/sensiedge)) is charged by using the wireless charger board (SIRWPT-A48).
+The sensor unit ([SIBAS-WPR32](https://www.arrow.com/en/products/sibas-wpr32/sensiedge)) is charged by using the wireless charger board ([SIRWPT-A48](https://www.arrow.com/en/products/sirwpt-a48/sensiedge)).
 
 The SensiTHING 1.0 device is powered by a Li-Ion battery with a capacity of 100 mAh. The battery is charged using the wireless charger. Connect the wireless charger to a 5V power source (USB port PC) using a micro USB cable. Place the SensiTHING 1.0 module on top of the wireless charger.  
 
