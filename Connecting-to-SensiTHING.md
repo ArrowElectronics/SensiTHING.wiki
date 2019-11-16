@@ -5,7 +5,7 @@
 Six blue LEDs should light up on the periphery of the charger platform.  
 
 <p align="center">
-     <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Six%20Blue%20LED.png" width="300">
+     <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Six%20Blue%20LED.png" width="500">
 </p>
 
 3. Place the sensor unit (with its receiver coil at the bottom) on top of the wireless charger as shown on the picture. Charging Status LED (1 blue LED) on the sensor unit - while blinking slowly (approximately once per second) - indicate the correct position of the two coils and that the charging process has been started.
