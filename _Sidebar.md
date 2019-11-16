@@ -5,7 +5,8 @@
 * [Getting Started][start]
   * [Connecting to SensiTHING][connect]
   * [Updating Firmware][fdemo]
-  * [Charging][charging]
+  * [Charging][charging]  
+* [Firmware Demo][fwdemo]
 
 
 [home]: https://github.com/ArrowElectronics/SensiTHING/wiki
@@ -15,3 +16,4 @@
 [connect]: Connecting-to-SensiTHING
 [fdemo]: Updating-firmware
 [charging]: charging
+[fwdemo]: Firmware-Demo
