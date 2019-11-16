@@ -11,7 +11,7 @@ While charging, the status is displayed on the blue LEDs:
 Approximate charging times from a fully discharged state to the following levels are listed below.
 
 | % Charged | Charging Time |
-| :-------- | :------------ |
+| :--------: | ------------ |
 | 20% | 40 Minutes |
 | 50% | 1 Hour 40 minutes |
 | 70% | 2 Hours 20 minutes |
