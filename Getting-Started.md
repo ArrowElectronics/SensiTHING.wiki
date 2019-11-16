@@ -23,7 +23,7 @@ Approximate charging times from a fully discharged state to the following levels
  20% - 40 Minutes  
  50% - 1 Hour 40 minutes  
  70% - 2 Hours 20 minutes  
-
+ 100%- -------------------
 
  
 2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX. 
