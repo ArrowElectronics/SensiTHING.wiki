@@ -17,7 +17,9 @@ For working with SensiTHING 1.0, the  [SensiEDGE Demo](https://drive.google.com/
 Contact SensiEDGE support services for further information:  
 kfeja@arroweurope.com.  
   
+# Next Steps
 
-# Firmware Updating  
+* [Connecting to SensiTHING](Connecting-to-SensiTHING)
+* [Firmware Updating](Updating-Firmware)  
 
 The SensiTHING Development Kit ships pre-loaded with firmware, but can be updated, if desired, by following the [updating firmware](Updating-firmware) instructions.
