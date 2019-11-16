@@ -18,7 +18,12 @@ Contact SensiEDGE support services for further information:
 kfeja@arroweurope.com.  
   
 # Connecting to SensiTHING 1.0
-1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it following the [charging instructions](charging).
+1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it following the [charging instructions](charging).  
+Approximate charging times from a fully discharged state to the following levels are listed below. 
+ 20% - 40 Minutes
+ 50% - 1 Hour 40 minutes
+ 70% - 2 Hours 20 minutes
+
  
 2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX. 
 Six blue LEDs should light up on the periphery of the charger platform.
