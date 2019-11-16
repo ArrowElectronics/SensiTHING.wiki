@@ -8,6 +8,7 @@ The process of updating the standard for BLE devices from SiLabs can be found at
 1. Download Blue Gecko mobile app (Android / iOS).
 2. Transfer the application.gbl file to your smartphone for the mobile app to find. 
   
+   1. Android users can use any transfer method e.g. Dropbox. Android users need to navigate to SiliconLabs_BGApp/OTAFiles directory in their phone's file system and create a new subfolder for storing the .gbl files. This is where the Blue Gecko App can find them.
     a. Android users can use any transfer method e.g. Dropbox. Android users need to navigate to SiliconLabs_BGApp/OTAFiles directory in their phone's file system and create a new subfolder for storing the .gbl files. This is where the Blue Gecko App can find them. 
   
     b. iOS users can upload the files to iCloud. The app will prompt to download the files from iCloud.
