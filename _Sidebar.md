@@ -2,7 +2,7 @@
 * [SensiTHING][home]
 * [Detailed Block Diagram][detailBD]
 * [SensiTHING Development Kit][dev]  
-  * [Getting Started][start]
+* [Getting Started][start]
   * [Updating Firmware][fdemo]
   * [Charging][charging]
 
