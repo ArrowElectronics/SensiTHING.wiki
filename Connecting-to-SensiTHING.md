@@ -4,7 +4,9 @@
 2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX.  
 Six blue LEDs should light up on the periphery of the charger platform.  
 
-<img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Six%20Blue%20LED.png" width="200">
+<p align="center">
+     <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Six%20Blue%20LED.png" width="300">
+</p>
 
 3. Place the sensor unit (with its receiver coil at the bottom) on top of the wireless charger as shown on the picture. Charging Status LED (1 blue LED) on the sensor unit - while blinking slowly (approximately once per second) - indicate the correct position of the two coils and that the charging process has been started.
 
