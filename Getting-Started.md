@@ -20,6 +20,4 @@ kfeja@arroweurope.com.
 # Next Steps
 
 * [Connecting to SensiTHING](Connecting-to-SensiTHING)
-* [Firmware Updating](Updating-Firmware)  
-
-The SensiTHING Development Kit ships pre-loaded with firmware, but can be updated, if desired, by following the [updating firmware](Updating-firmware) instructions.
+* [Updating Firmware ](Updating-Firmware)  
