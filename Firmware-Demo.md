@@ -36,7 +36,7 @@ The project directory (**\Projects\SensiTHING1.0**) contains the file and folder
 The entry point of the application is in file \Projects\SensiTHING1.0\main.c. 
  
 Contact SensiEDGE support services for further information:  
-mailto: Support@SensiEDGE.com.  
+mailto: kfeja@arroweurope.com.  
 
 # Software Dependencies  
 
