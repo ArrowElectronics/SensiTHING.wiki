@@ -26,7 +26,7 @@ Approximate charging times from a fully discharged state to the following levels
  100%- -------------------
 
  
-2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX. 
+2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX.  
 Six blue LEDs should light up on the periphery of the charger platform.
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
