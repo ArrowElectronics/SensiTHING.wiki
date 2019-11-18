@@ -48,6 +48,7 @@ After a device connects to the SensiTHING sensor unit, the green LED blinks and 
    <b>Figure: SensiTHING 1.0 in active mode</b>
 </p> 
 
+By default, only one sensor unit can be connected at any time to the SensiEDGE Windows App.  
 
 <p align="center"> 
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/Environment_sensor_information_in_SensiEDGE_Demo.png"/>
