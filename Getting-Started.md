@@ -20,10 +20,12 @@ kfeja@arroweurope.com.
 # Connecting to SensiTHING 1.0
 1. Before turning on the sensor unit (SIBAS-WPR32) we recommend charging it following the [charging instructions](charging).
  
-2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX. 
+2. Connect the wireless charger board to a USB power source (i.e. a free USB port on your laptop). The USB cable is not included in the BOX.  
 Six blue LEDs should light up on the periphery of the charger platform.
 <p align="center">
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Six%20Blue%20LED.png" width="400">
+   <br/>
+   <b>Figure: SensiTHING 1.0 in SensiEDGE Demo</b>
 </p>
 
 3. Place the sensor unit (with its receiver coil at the bottom) on top of the wireless charger as shown on the picture. Charging Status LED (1 blue LED) on the sensor unit - while blinking slowly (approximately once per second) - indicate the correct position of the two coils and that the charging process has been started.
@@ -31,7 +33,6 @@ Six blue LEDs should light up on the periphery of the charger platform.
 4. To activate the sensor unit, press and hold the button for 5 seconds until the Status LED lights up red.
 
 5. Launch, by double-clicking on the icon, the “SensiEDGE Demo” application. By a default, the device has a Bluetooth name “SensiTHING1.0”. Status LED will change from RED to Green light that Indicate Connected to the APP.
-Figure 4 - SensiTHING 1.0 in “SensiEDGE Demo”
  
 <p align="center">
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_in_SensiEDGE_Demo.png"/>
@@ -40,15 +41,6 @@ Figure 4 - SensiTHING 1.0 in “SensiEDGE Demo”
 </p>
 
 After a device connects to the SensiTHING sensor unit, the green LED blinks and the “SensiEDGE Demo” Windows App shows sensor information in the “Environment” mode.
-
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">  
-
-By a default, the device has a Bluetooth name "SensiTHING1.0".  
-  
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
- 
-After a device connects to SensiTHING, the green led blinks and the "**SensiEDGE Demo**" shows Environment sensors information. 
-
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Active_Mode.png" width="300"/>  
