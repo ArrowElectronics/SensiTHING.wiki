@@ -68,7 +68,8 @@ Also see an additional [detailed block diagram](SensiTHING-1.0-Module-Detailed-B
     <td>fast blink</td>
   </tr>
 </table> 
-
+ <br/>
+  
 ### Further Details
 See [product brief](../blob/master/board_design/SensiThing_PB.pdf) for a summary of product features and benefits.
 
