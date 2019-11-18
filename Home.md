@@ -16,11 +16,15 @@ Also see an additional [detailed block diagram](SensiTHING-1.0-Module-Detailed-B
 
 <table>
   <tr>
-    <td>One</td>
-    <td>Two</td>
+    <th> &nbsp; </th>
+    <th colspan="2">Status LED</th>
+    <th>Charging LED</th>
   </tr>
   <tr>
-    <td colspan="2">Three</td>
+    <td>&nbsp;</td>
+    <td>Red</td>
+    <td>Green</td>
+    <td>Blue</td>
   </tr>
 </table> 
 
