@@ -12,7 +12,17 @@ Also see an additional [detailed block diagram](SensiTHING-1.0-Module-Detailed-B
 
    | Status LED | Charging LED 
 ---|------------|-------------- 
+   
 
+<table>
+  <tr>
+    <td>One</td>
+    <td>Two</td>
+  </tr>
+  <tr>
+    <td colspan="2">Three</td>
+  </tr>
+</table> 
 
 ### Further Details
 See [product brief](../blob/master/board_design/SensiThing_PB.pdf) for a summary of product features and benefits.
