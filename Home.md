@@ -4,7 +4,7 @@
 SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for environmental sensing applications. SensiTHING features pre-certified Bluetooth® Low Energy (BLE) 5.0 connectivity and wireless charging technology. It features an array of sensors including accelerometer, temperature, smoke detection, and more.
 
 ### Product Photo
-![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Module.png)  
+![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Product_Image.png)  
 
 ### Block Diagram  
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiThing_BlockDiagram.jpg)
