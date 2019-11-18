@@ -10,8 +10,8 @@ SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for e
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiThing_BlockDiagram.jpg)
 Also see an additional [detailed block diagram](SensiTHING-1.0-Module-Detailed-Block-Diagram)  
 
-   | Status LED | Charging LED 
----|------------|-------------- 
+         | Status LED | Charging LED 
+---------|------------|-------------- 
    
 
 <table>
@@ -25,6 +25,48 @@ Also see an additional [detailed block diagram](SensiTHING-1.0-Module-Detailed-B
     <td>Red</td>
     <td>Green</td>
     <td>Blue</td>
+  </tr>
+  <tr>
+    <td>Device OFF</td>
+    <td>off</td>
+    <td>off</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>Device ON, not connected to the app</td>
+    <td>blink</td>
+    <td>off</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>Device ON, connected to the app</td>
+    <td>off</td>
+    <td>blink</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>App control LED State On</td>
+    <td>on</td>
+    <td>blink</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>App control LED State Off</td>
+    <td>off</td>
+    <td>blink</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>SensiTHING charging, correctly placed on the charger</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>slow blink</td>
+  </tr>
+  <tr>
+    <td>SensiTHING is not placed correctly on the charger, please reposition!</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>fast blink</td>
   </tr>
 </table> 
 
