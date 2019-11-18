@@ -6,7 +6,12 @@ The SensiTHING Development Kit (part number [SIBAS-WC-DKL](https://www.arrow.com
 2. Connector Board for a programmer
 3. Wireless Charger  
 
-<img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiThing-Dev-Kit.png" width="600"> 
+<p align="center">
+    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiThing-Dev-Kit.png" width="600">
+    <br/>
+    <b>Figure: SensiTHING 1.0 Dev Kit</b>
+</p>
+  
 
 # Next Steps  
 
