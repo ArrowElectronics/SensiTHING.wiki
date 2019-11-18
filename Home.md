@@ -5,7 +5,17 @@ SensiTHING is an Arm®-based high-performance System on Module (SoM) ideal for e
 
 ### Product Photo
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_Module.png)  
+<span align="center" width="300">
+     <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Active_Mode.png" width="300">
+     <br>
+     <b>Wireless Charger</b>
+</span>
 
+<span align="center" width="300">
+     <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Active_Mode.png" width="300">
+     <br>
+     <b>SensiTHING Module</b>
+</span>
 ### Block Diagram  
 ![](https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiThing_BlockDiagram.jpg)
 Also see an additional [detailed block diagram](SensiTHING-1.0-Module-Detailed-Block-Diagram)  
