@@ -18,9 +18,9 @@ Also see an additional [detailed block diagram](SensiTHING-1.0-Module-Detailed-B
   </tr>
   <tr>
     <td>&nbsp;</td>
-    <td>Red</td>
-    <td>Green</td>
-    <td>Blue</td>
+    <td><b>Red</b></td>
+    <td><b>Green</b></td>
+    <td><b>Blue</b></td>
   </tr>
   <tr>
     <td>Device OFF</td>
