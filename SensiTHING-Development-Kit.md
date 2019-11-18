@@ -16,7 +16,7 @@ The SensiTHING Development Kit (part number [SIBAS-WC-DKL](https://www.arrow.com
 # Reference Documentation
 
 * BOM
-  - [SIBAS_WPR32](https://github.com/ArrowElectronics/SensiTHING/blob/master/Bill%20of%20Materials/SIBAS_WPR32_BoM_BoM_rev.a.03.xlsx)
+  - [SIBAS-WPR32](https://github.com/ArrowElectronics/SensiTHING/blob/master/Bill%20of%20Materials/SIBAS_WPR32_BoM_BoM_rev.a.03.xlsx)
   - [SIRWPT-A48](https://github.com/ArrowElectronics/SensiTHING/blob/master/Bill%20of%20Materials/SIRWPT-A48_BoM_rev.a.00.xlsx)  
 * [Schematics](https://github.com/ArrowElectronics/SensiTHING/blob/master/Schematics/simba_dkl_schematics.pdf)
 
