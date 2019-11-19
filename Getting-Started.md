@@ -40,7 +40,7 @@ Six blue LEDs should light up on the periphery of the charger platform.
    <b>Figure: SensiTHING 1.0 in SensiEDGE Demo</b>
 </p>
 
-After a device connects to the SensiTHING sensor unit, the green LED blinks and the “SensiEDGE Demo” Windows App shows sensor information in the “Environment” mode.
+6. Click on the "S" icon next to the device name on the "Device Page" of the SensiEDGE Windows App to establish a Bluetooth connection. After a device connects to the SensiTHING sensor unit, the green LED blinks and the “SensiEDGE Demo” Windows App shows sensor information in the “Environment” mode.
 
 <p align="center">
    <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Active_Mode.png" width="300"/>  
