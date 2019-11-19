@@ -61,13 +61,13 @@ The SensiTHING module has two LEDs: a bicolor red/green Status LED, and a blue C
     <td>SensiTHING charging, correctly placed on the charger</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
-    <td>slow blink</td>
+    <td>slow blink 0.8s</td>
   </tr>
   <tr>
     <td>SensiTHING is not placed correctly on the charger, please reposition!</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
-    <td>fast blink</td>
+    <td>fast blink 0.3s</td>
   </tr>
 <tr>
     <td>SensiTHING charging is complete</td>
