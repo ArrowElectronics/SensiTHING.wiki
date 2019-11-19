@@ -72,6 +72,8 @@ By default, the SensiTHING 1.0 has five available working modes. Note that addit
    <b>Figure: Available modes of SensiTHING 1.0</b>
 </p>  
 
+(Note: To disconnect the Bluetooth connection, either close the App or turn off the SensiTHING module by pressing the button and holding for 3 sec.)  
+
 # Firmware Updating  
 
 The SensiTHING Development Kit ships pre-loaded with firmware, but can be updated, if desired, by following the [updating firmware](Updating-firmware) instructions.
