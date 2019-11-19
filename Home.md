@@ -13,6 +13,8 @@ Also see an additional [detailed block diagram](SensiTHING-1.0-Module-Detailed-B
  
 ### SensiTHING module LED Description  
 
+The SensiTHING module has two LEDs: a bicolor red/green Status LED, and a blue Charging LED. The table below describes the behavior.
+
 <table>
   <tr>
     <th> &nbsp; </th>
