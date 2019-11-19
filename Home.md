@@ -69,6 +69,12 @@ The SensiTHING module has two LEDs: a bicolor red/green Status LED, and a blue C
     <td>&nbsp;</td>
     <td>fast blink</td>
   </tr>
+<tr>
+    <td>SensiTHING charging is complete</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>lit constantly</td>
+  </tr>
 </table> 
 
   
