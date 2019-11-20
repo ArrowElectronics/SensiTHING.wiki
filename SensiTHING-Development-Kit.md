@@ -13,12 +13,12 @@ The SensiTHING Development Kit (part number [SIBAS-WC-DKL](https://www.arrow.com
 </p>
   
 
-# Next Steps  
+## Next Steps  
 
 * [Getting Started](Getting-Started)
 * [Updating Firmware](Updating-Firmware)  
 
-# Reference Documentation
+## Reference Documentation
 
 * BOM
   - [SensiTHING Module (SIBAS-WPR32)](https://github.com/ArrowElectronics/SensiTHING/blob/master/Bill%20of%20Materials/SIBAS_WPR32_BoM_BoM_rev.a.03.xlsx)
