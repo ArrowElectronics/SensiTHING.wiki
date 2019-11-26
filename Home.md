@@ -83,11 +83,11 @@ See [product brief](../blob/master/board_design/SensiThing_PB.pdf) for a summary
 
 ### Featured Products  
 [Analog Devices' LTC4124](https://www.arrow.com/en/products/search?cat=&q=LTC4124&r=true): Wireless power receiver and 400mA buck battery charger  
-[Analog Devices ADPD188BI](https://www.arrow.com/en/products/search?cat=&q=ADPD188BI&r=true): Optical module for smoke detection which includes two LEDs, photodiode, and Analog Front-End (AFE) integrated together in a single package  
-[Analog Devices ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Low-power 3-axis accelerometer  
-[Analog Devices ADT7420](https://www.arrow.com/en/products/search?q=ADT7420&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): ±0.25°C accurate temperature sensor  
+[Analog Devices' ADPD188BI](https://www.arrow.com/en/products/search?cat=&q=ADPD188BI&r=true): Optical module for smoke detection which includes two LEDs, photodiode, and Analog Front-End (AFE) integrated together in a single package  
+[Analog Devices' ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Low-power 3-axis accelerometer  
+[Analog Devices' ADT7420](https://www.arrow.com/en/products/search?q=ADT7420&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): ±0.25°C accurate temperature sensor  
 [ Silicon Labs' BGM13P](https://www.arrow.com/en/products/search?cat=&q=BGM13P&r=true): Blue Gecko Bluetooth® 5.0 LE and Bluetooth Mesh Module  
-[Silicon Labs Si7006-A20](https://www.arrow.com/en/products/search?cat=&q=Si7006-A20&r=true): Humidity sensor  
+[Silicon Labs' Si7006-A20](https://www.arrow.com/en/products/search?cat=&q=Si7006-A20&r=true): Humidity sensor  
 
 # SensiTHING Development Kit  
 Find information about the SensiTHING Development Kit [here](SensiTHING-Development-Kit)
