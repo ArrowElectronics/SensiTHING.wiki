@@ -81,7 +81,8 @@ The SensiTHING module has two LEDs: a bicolor red/green Status LED, and a blue C
 ### Further Details
 See [product brief](../blob/master/board_design/SensiThing_PB.pdf) for a summary of product features and benefits.
 
-### Featured Products
+### Featured Products  
+[Analog Devices' LTC4124](https://www.arrow.com/en/products/search?cat=&q=LTC4124&r=true): Wireless power receiver and 400mA buck battery charger  
 [Analog Devices ADPD188BI](https://www.arrow.com/en/products/search?cat=&q=ADPD188BI&r=true): Optical module for smoke detection which includes two LEDs, photodiode, and Analog Front-End (AFE) integrated together in a single package  
 [Analog Devices ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Low-power 3-axis accelerometer  
 [Analog Devices ADT7420](https://www.arrow.com/en/products/search?q=ADT7420&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): ±0.25°C accurate temperature sensor  
