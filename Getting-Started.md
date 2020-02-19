@@ -12,7 +12,7 @@ Since the SensiTHING 1.0 module does not have a hard power button, it is always 
 
 # Windows application "SensiEDGE Demo"   
 
-Download and install the [SensiEDGE Demo](https://github.com/ArrowElectronics/SensiTHING/tree/master/Install/Setup%20Files) application. 
+Download and install the [SensiEDGE Demo](https://github.com/ArrowElectronics/SensiTHING/blob/master/Install/Setup%20Files/setup1.4.0.exe) application. 
  
 Contact SensiEDGE support services for further information:  
 kfeja@arroweurope.com.  
