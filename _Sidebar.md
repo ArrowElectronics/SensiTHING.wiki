@@ -5,6 +5,7 @@
   * [Getting Started][start]
   * [Updating Firmware][fdemo]
   * [Charging][charging]
+* [Source Code](https://github.com/SensiEDGE/SensiTHING1.0)
 
 
 [home]: https://github.com/ArrowElectronics/SensiTHING/wiki
