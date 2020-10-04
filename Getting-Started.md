@@ -84,6 +84,6 @@ The SensiTHING Development Kit ships pre-loaded with firmware, but can be update
 
 # SensiTHING Android App
 
-The SensiTHING Android App is a feature-reduced option in comparison to the SensiEDGE Windows App and is offered as an option to demonstrate connectivity on a mobile device running the Android OS. It can be used to show data on a chart.
+The SensiTHING Android App is a feature-reduced option in comparison to the Windows application "SensiEDGE Demo" and is offered as an option to demonstrate connectivity on a mobile device running the Android OS. It can be used to show data on a chart.
 
 Download and install the [SensiEDGE Android App](https://github.com/ArrowElectronics/SensiTHING/blob/master/Install/Setup%20Files/sensors_dashboard-1.0.6-5-sensithing-debug.apk) application.
